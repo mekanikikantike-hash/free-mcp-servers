@@ -4,6 +4,26 @@
 
 Built, hosted and checked by [Faceabot](https://faceabot.com). Each page gives the functions, a real answer, the limits and the measured reliability.
 
+## One line: write faceabot.com/ in front of a link
+
+Your AI cannot read a YouTube video, a Word or Excel file, or the text in a picture? Write `faceabot.com/` in front of the link and give that address to your AI:
+
+```
+https://faceabot.com/https://www.youtube.com/watch?v=jNQXAC9IVRw
+```
+
+Quick questions work the same way, with nothing to install:
+
+```
+https://faceabot.com/weather/Paris
+https://faceabot.com/rate/100/usd/eur
+https://faceabot.com/holidays/BE/2027
+```
+
+The answer is plain text. In a terminal, `curl faceabot.com` lists every word. Guide: https://faceabot.com/one-line
+
+## The servers
+
 | Server | What it does | Address (streamable HTTP) |
 |---|---|---|
 | [YouTube transcript](https://faceabot.com/youtube-transcript-mcp) | Read what is said in any public YouTube video that has captions: full text with timestamps, title, channel, duration. Also a channel's latest videos. | `https://youtube.faceabot.com/mcp` |
